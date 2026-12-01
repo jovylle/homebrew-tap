@@ -1,6 +1,6 @@
 cask "menubarwindows@beta" do
-  version "0.1.3-beta.13"
-  sha256 "0747744122b902114f2ae26977625833aed1a5f2024352f7ec1d0993da54033e"
+  version "0.1.4-beta.14"
+  sha256 "1cb3df5f6a8256a2a00df509dfe0e28083a28c7a77587e20fde1e8181023ee2b"
 
   url "https://github.com/jovylle/menubar-windows/releases/download/v#{version}/MenubarWindows-#{version}.dmg"
   name "MenubarWindows"
