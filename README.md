@@ -13,3 +13,14 @@ go to System Settings > Privacy & Security and click **Open Anyway**. Then switc
 Accessibility.
 
 Update with `brew upgrade --cask menubarwindows`. Remove with `brew uninstall --cask menubarwindows`.
+
+## MacWindowHopper
+
+Option+Tab window switcher for macOS 13+ (Apple silicon).
+
+```sh
+brew tap jovylle/tap
+brew install --cask macwindowhopper
+```
+
+The build is not notarized: open it once, then click **Open Anyway** in System Settings > Privacy & Security and switch on Accessibility.
